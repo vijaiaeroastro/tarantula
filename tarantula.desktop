@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Tarantula
+Comment=Web browser
+Exec=bin/fogos-qml6 qml/Main.qml --hide-scrollbars --enable-features=OverlayScrollbar %u
+Icon=assets/spider.png
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
+X-Lomiri-Splash-Color=#241045
+X-Lomiri-Splash-Show-Header=false

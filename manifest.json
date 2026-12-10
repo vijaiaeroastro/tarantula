@@ -1,0 +1,16 @@
+{
+    "name": "tarantula.fogos",
+    "title": "Tarantula",
+    "description": "Web browser with the address bar at the bottom: tabs, private tabs, bookmarks, history, downloads and ad blocking (Qt 6 WebEngine)",
+    "version": "0.3.0",
+    "architecture": "arm64",
+    "framework": "ubuntu-touch-24.04-2.x",
+    "maintainer": "Vijai Kumar <tarantula@vijaiaeroastro.com>",
+    "hooks": {
+        "tarantula": {
+            "apparmor": "tarantula.apparmor",
+            "desktop": "tarantula.desktop",
+            "urls": "tarantula.url-dispatcher"
+        }
+    }
+}

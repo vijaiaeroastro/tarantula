@@ -1,0 +1,5 @@
+! Tarantula's own list: "get our app / browser" banners that make no sense on this phone (EasyList syntax).
+! Shipped with the app; not part of the weekly EasyList update.
+duckduckgo.com##[data-testid="serp-atb-btn"]
+duckduckgo.com##[data-testid="mobile-atb-banner"]
+duckduckgo.com##[data-testid="mobile-home-promo"]
